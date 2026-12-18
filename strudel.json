@@ -1,5 +1,9 @@
 {
   "_base": "https://raw.githubusercontent.com/b6gm6n/various-samples/bagman/",
+  "bagclap": [
+    "bagclap/00_808.wav",
+    "bagclap/01_KPR77.wav"
+  ],
   "bagkick": [
     "bagkick/00_punchy.wav",
     "bagkick/01_deep.wav"
