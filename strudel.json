@@ -4,6 +4,10 @@
     "bagclap/00_808.wav",
     "bagclap/01_KPR77.wav"
   ],
+  "bagglitch": [
+    "bagglitch/00_606_sequence.wav",
+    "bagglitch/01_cylob.wav"
+  ],
   "bagkick": [
     "bagkick/00_punchy.wav",
     "bagkick/01_deep.wav"
